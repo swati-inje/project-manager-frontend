@@ -1,0 +1,163 @@
+.tasks-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+  }
+  
+  /* Header */
+  .tasks-header h2 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 600;
+  }
+  
+  .tasks-header p {
+    margin-top: 5px;
+    color: #777;
+  }
+  
+  /* Create Task Card */
+  .create-task-card {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  }
+  
+  .create-task-card input {
+    flex: 1;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    outline: none;
+  }
+  
+  .create-task-card input:focus {
+    border-color: #6a11cb;
+  }
+  
+  .create-task-card button {
+    background: linear-gradient(135deg, #5f72ff, #6a11cb);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .create-task-card button:hover {
+    transform: translateY(-2px);
+  }
+  
+  /* Grid */
+  .tasks-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+  }
+  
+  /* Task Card */
+  .task-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: 0.3s;
+  }
+  
+  .task-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  /* Header */
+  .task-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .description {
+    color: #666;
+    font-size: 14px;
+  }
+  
+  /* Status Badge */
+  .status-badge {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+  }
+  
+  /* Status Colors */
+  .status-badge.TODO {
+    background: #ffeaa7;
+    color: #b7791f;
+  }
+  
+  .status-badge.IN_PROGRESS {
+    background: #74b9ff;
+    color: white;
+  }
+  
+  .status-badge.DONE {
+    background: #55efc4;
+    color: #065f46;
+  }
+  
+  /* Status Buttons */
+  .status-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+  }
+  
+  .status-buttons button {
+    flex: 1;
+    border: none;
+    padding: 6px;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #f0f0f0;
+    transition: 0.3s;
+  }
+  
+  .status-buttons button:hover {
+    background: #dfe6ff;
+  }
+  
+  /* Delete */
+  .delete-btn {
+    margin-top: 8px;
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 6px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 40px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  }
+  
+  .empty-state img {
+    width: 200px;
+    margin-bottom: 20px;
+  }
+  
+  .empty-state p {
+    color: #777;
+    font-size: 16px;
+  }

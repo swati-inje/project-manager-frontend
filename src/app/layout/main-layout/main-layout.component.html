@@ -1,0 +1,18 @@
+<div class="layout">
+
+  <header class="navbar">
+    <h2 class="logo">Project Manager</h2>
+    <button class="logout-btn" (click)="logout()">Logout</button>
+  </header>
+
+  <div class="content">
+    <aside class="sidebar">
+      <a routerLink="/projects" routerLinkActive="active">Projects</a>
+    </aside>
+
+    <main class="main">
+      <router-outlet></router-outlet>
+    </main>
+  </div>
+
+</div>

@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Swati",
+      "email": "swati@gmail.com",
+      "password": "123456",
+      "role": "OWNER"
+    }
+  ],
+  "projects": [],
+  "tasks": []
+}

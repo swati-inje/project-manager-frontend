@@ -1,0 +1,48 @@
+<div class="tasks-wrapper">
+
+  <div class="tasks-header">
+    <div>
+      <h2>Tasks</h2>
+      <p>Track progress and manage workflow efficiently</p>
+    </div>
+  </div>
+
+  <div class="card create-task-card">
+    <input [(ngModel)]="newTask.title" placeholder="Task Title" />
+    <input [(ngModel)]="newTask.description" placeholder="Description" />
+    <button (click)="createTask()">Add Task</button>
+  </div>
+
+  <div *ngIf="tasks.length === 0" class="empty-state">
+    <img src="notask.svg" alt="No tasks" />
+    <p>No tasks yet. Add one to get started 🚀</p>
+  </div>
+
+  <div class="tasks-grid">
+    <div *ngFor="let task of tasks" class="task-card">
+
+      <div class="task-header">
+        <h3>{{ task.title }}</h3>
+        <span class="status-badge"
+              [ngClass]="task.status">
+          {{ task.status }}
+        </span>
+      </div>
+
+      <p class="description">{{ task.description }}</p>
+
+      <div class="status-buttons">
+        <button (click)="updateStatus(task, 'TODO')">TODO</button>
+        <button (click)="updateStatus(task, 'IN_PROGRESS')">IN PROGRESS</button>
+        <button (click)="updateStatus(task, 'DONE')">DONE</button>
+      </div>
+
+      <button class="delete-btn"
+              (click)="deleteTask(task.id!)">
+        Delete
+      </button>
+
+    </div>
+  </div>
+
+</div>
